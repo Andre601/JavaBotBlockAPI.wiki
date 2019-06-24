@@ -8,7 +8,7 @@ The class allows you to...
 
 ## Create an instance
 It is recommended to use the [Builder](#Builder) to create an instance.  
-However, if you have knowledge of what you need to provide and what they do you can use one of the following ways to create:  
+However, if you have knowledge of what you need to provide and what those values are for, then feel free to use this constructor:  
 ```java
 /*
  * Sets the Map containing the sites and tokens and also the update interval.
@@ -43,7 +43,7 @@ If a value with the same site name is already set, it will be overriden.
 **You have to use this AT LEAST once!**
 
 #### `setAuthTokens(Map<String, String> authTokens)`
-> **Required?** Yes/No (Depends on if you called [`addAuthTokens(String, String)`](#addauthtoken-site-string-token)  
+> **Required?** No (If you called [`addAuthTokens(String, String)`](#addauthtoken-site-string-token))  
 > **Values**: `Map<String, String>`
 >
 > **May throw**:
@@ -53,7 +53,7 @@ Set the Map directly with the sites and their token.
 This will override the ENTIRE Map and all its previous entries!
 
 #### `setUpdateInterval(int updateInterval)`
-> **Required?** No (Default value is 30)  
+> **Required?** No (Has a default value of 30)  
 > **Values**: `Integer`
 >
 > **May throw**:
@@ -65,4 +65,4 @@ Sets the delay in which the guild counts should be posted.
 > **Required?** Yes  
 > **Values**: `None`
 
-This will create the BotBlockAPI instance which means it should be called lastly.
+This will create the BotBlockAPI instance which means it should be called last.
