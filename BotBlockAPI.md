@@ -4,7 +4,7 @@ The BotBlockAPI is the essential class for handling the information used in the 
 
 The class allows you to...
 - Add Botlist sites and their API-tokens. For a list of supported sites, click [here][API]
-- Set a delay for posting a the guild counts.
+- Set a delay for posting the guild counts.
 
 ## Create an instance
 It is recommended to use the [Builder](#Builder) to create an instance.  
