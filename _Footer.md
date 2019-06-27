@@ -6,7 +6,7 @@
 [BadgeDownload]: https://api.bintray.com/packages/andre601/maven/JavaBotBlockAPI/images/download.svg
 [Download]: https://bintray.com/andre601/maven/JavaBotBlockAPI/_latestVersion
 
-[Javadocs]: https://andre601.github.com/jbba-doc
+[Javadocs]: https://andre601.github.io/jbba-doc
 
 > **JavaBotBlockAPI** - A continued for of [BotBlock4J] for the [BotBlock API]  
 >
