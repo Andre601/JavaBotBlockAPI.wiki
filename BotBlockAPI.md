@@ -63,6 +63,8 @@ This will override the ENTIRE Map and all its previous entries!
 
 Sets the delay in which the guild counts should be posted.  
 
+The delay cannot be less than 2. This is due to BotBlock's rate limit which is 1 request every 120 seconds.
+
 #### `build()`
 > **Required?** Yes  
 > **Values**: `None`
