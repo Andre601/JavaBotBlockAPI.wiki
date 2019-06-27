@@ -37,8 +37,10 @@ The Builder has the following methods available:
 > **May throw**:
 > - `NullPointerException` - When either site or token are empty/null
 
-Adds a site and the corresponding site to a Map that will be used for posting the guild counts.  
+Adds a site and the corresponding token to a Map that will be used for posting the guild counts.  
 If a value with the same site name is already set, it will be overriden.
+
+You may receive the API-token from the botlist your bot is on.
 
 **You have to use this AT LEAST once!**
 
