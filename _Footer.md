@@ -8,7 +8,7 @@
 
 [Javadocs]: https://andre601.github.io/jbba-doc
 
-> **JavaBotBlockAPI** - A continued for of [BotBlock4J] for the [BotBlock API]  
+> **JavaBotBlockAPI** - A continued fork of [BotBlock4J] for the [BotBlock API]  
 >
 > Created by **[Andre601]** | **[Javadocs]**
 
